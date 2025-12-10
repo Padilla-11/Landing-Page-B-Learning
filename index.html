@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B-Learning - Curso Vacacional de Inglés</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Partículas de fondo -->
+    <canvas id="particles-canvas"></canvas>
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="Pictures/Logo sin fondo.png" alt="B-Learning Logo" class="logo-image">
+                </div>
+                <nav class="contact-buttons">
+                    <a href="#contact" class="contact-header whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.instagram.com/blearning_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contact-header instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-letters">
+                <span class="letter" style="--delay: 0s;">A</span>
+                <span class="letter" style="--delay: 0.2s;">B</span>
+                <span class="letter" style="--delay: 0.4s;">C</span>
+                <span class="letter" style="--delay: 0.6s;">D</span>
+                <span class="letter" style="--delay: 0.8s;">E</span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    Vacaciones 2024-2025
+                    <i class="fas fa-star"></i>
+                </div>
+                <h1 class="animated-title">Curso Vacacional de Inglés</h1>
+                <p class="hero-subtitle fade-in-up" style="animation-delay: 0.2s;">Aprende inglés de manera divertida con juegos y actividades</p>
+                <p class="hero-description fade-in-up" style="animation-delay: 0.4s;">
+                    Programa especializado para niños de 5 a 13 años durante las vacaciones de invierno. 
+                    Metodología lúdica que combina aprendizaje y diversión.
+                </p>
+                <a href="#contact" class="cta-button fade-in-up" style="animation-delay: 0.6s;">
+                    <span>¡Inscríbete Ahora!</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="scroll-reveal">¿Por qué elegir B-Learning?</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="card-shine"></div>
+                    <div class="feature-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Aprendizaje Lúdico</h3>
+                    <p>Juegos interactivos, canciones y actividades divertidas que hacen del aprendizaje una experiencia memorable y efectiva.</p>
+                    <div class="card-corner"></div>
+                </div>
+                <div class="feature-card scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="card-shine"></div>
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Profesores Especializados</h3>
+                    <p>Docentes con experiencia en enseñanza de inglés para niños, utilizando metodologías adaptadas a cada grupo de edad.</p>
+                    <div class="card-corner"></div>
+                </div>
+                <div class="feature-card scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="card-shine"></div>
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Grupos Reducidos</h3>
+                    <p>Máximo 10 niños por grupo para garantizar atención personalizada y un ambiente de aprendizaje óptimo.</p>
+                    <div class="card-corner"></div>
+                </div>
+                <div class="feature-card scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="card-shine"></div>
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Actividades Creativas</h3>
+                    <p>Manualidades, teatro, música y proyectos artísticos integrados al aprendizaje del inglés.</p>
+                    <div class="card-corner"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <canvas id="info-canvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="scroll-reveal">Información del Curso</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="info-grid">
+                <div class="info-card scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="info-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Edades</h3>
+                    <p class="count-up" data-target="5">0</p>
+                    <span class="info-detail">a</span>
+                    <p class="count-up" data-target="13">0</p>
+                    <span class="info-detail">años</span>
+                    <span class="info-detail">Grupos divididos por edad y nivel</span>
+                </div>
+                <div class="info-card scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="info-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Fechas</h3>
+                    <p>Vacaciones de Invierno</p>
+                    <span class="info-detail">Entre el fin del año escolar y el inicio del siguiente</span>
+                </div>
+                <div class="info-card scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horarios</h3>
+                    <p>8:00 AM - 12:00 PM</p>
+                    <span class="info-detail">Lunes a Viernes</span>
+                    <div class="time-indicator">
+                        <div class="time-bar"></div>
+                    </div>
+                </div>
+                <div class="info-card scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="info-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Inversión</h3>
+                    <p>$180.000</p>
+                    <span class="info-detail">Curso completo</span>
+                    <div class="price-badge">¡Mejor precio!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="scroll-reveal">Galería de Actividades</h2>
+                <p class="section-subtitle">Momentos especiales de ediciones anteriores</p>
+                <div class="section-underline"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.1s;">
+                    <img src="Pictures/Desayuno.jpg" alt="Actividad de juegos en inglés">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-gift"></i>
+                            <h4>Merry Christmas</h4>
+                            <p>Celebrando la navidad</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.2s;">
+                    <img src="Pictures/Dia de deporte.jpg" alt="Taller de manualidades">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-running"></i>
+                            <h4>Día de Deporte</h4>
+                            <p>Actividad física y diversión</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.3s;">
+                    <img src="Pictures/Dia de deporte 3.jpg" alt="Actividad musical">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-music"></i>
+                            <h4>Música y Danza</h4>
+                            <p>Bailo mientras aprendo</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.4s;">
+                    <img src="Pictures/Pijamada.jpg" alt="Teatro en inglés">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-theater-masks"></i>
+                            <h4>Teatro</h4>
+                            <p>Dramatizaciones divertidas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.5s;">
+                    <img src="Pictures/Dia de cocina.jpg" alt="Trabajo en equipo">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Día de Cocina</h4>
+                            <p>Cocino y aprendo</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+                <div class="gallery-item scroll-reveal" style="animation-delay: 0.6s;">
+                    <img src="Pictures/Bienvenida.jpg" alt="Certificación">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-certificate"></i>
+                            <h4>Certificación</h4>
+                            <p>Celebrando logros</p>
+                        </div>
+                    </div>
+                    <div class="gallery-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <canvas id="contact-canvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="scroll-reveal">¡Contáctanos!</h2>
+                <p class="section-subtitle">¿Listo para que tu hijo viva esta experiencia única?</p>
+                <div class="section-underline light"></div>
+            </div>
+            
+            <div class="contact-methods">
+                <div class="contact-method scroll-reveal" style="animation-delay: 0.1s;">
+                    <div class="contact-icon whatsapp-bg">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Envíanos un mensaje para más información</p>
+                    <a href="https://wa.me/573216127182" class="contact-button whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Contactar por WhatsApp
+                    </a>
+                </div>
+                
+                <div class="contact-method scroll-reveal" style="animation-delay: 0.2s;">
+                    <div class="contact-icon instagram-bg">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Síguenos para ver más actividades</p>
+                    <a href="https://www.instagram.com/blearning_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="contact-button instagram-btn" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                        Seguir en Instagram
+                    </a>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-detail scroll-reveal" style="animation-delay: 0.3s;">
+                    <div class="detail-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h4>Ubicación</h4>
+                        <p>Sede física - Dirección por confirmar</p>
+                    </div>
+                </div>
+                <div class="contact-detail scroll-reveal" style="animation-delay: 0.4s;">
+                    <div class="detail-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h4>Horario de Atención</h4>
+                        <p>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="urgency-message scroll-reveal" style="animation-delay: 0.5s;">
+                <i class="fas fa-exclamation-circle pulse-icon"></i>
+                <p><strong>¡Cupos limitados!</strong> Asegura el lugar de tu hijo inscribiéndolo ahora.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>B-Learning</h3>
+                    <p>Transformando el aprendizaje del inglés en una aventura divertida para los niños.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/573216127182" target="_blank" class="social-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/blearning_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fab fa-whatsapp"></i> 3216127182</p>
+                    <p><i class="fab fa-instagram"></i> @blearning_</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Información del Curso</h4>
+                    <p><i class="fas fa-child"></i> Edades: 5 a 13 años</p>
+                    <p><i class="fas fa-clock"></i> Horario: 8:00 AM - 12:00 PM</p>
+                    <p><i class="fas fa-tag"></i> Precio: $180.000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 B-Learning. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón scroll to top -->
+    <button id="scroll-top" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
